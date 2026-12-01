@@ -1,23 +1,9 @@
-Hi, I'm Pugalenthi S 👋
-
 🎓 B.Tech Information Technology Student
 
 💻 Aspiring Software Developer
 
-🚀 About Me
+🚀 Learning Python, Java & HTML
 
-- 🌱 Currently learning Python and Java
-- 💡 Interested in Software Development
-- 🎯 Building my programming skills
+🌱 Passionate about Software Development
 
-🛠️ Skills
-
-- Python (Beginner)
-- Java (Beginner)
-- HTML (Learning)
-
-📫 Connect with Me
-
-- GitHub: https://github.com/pugalsanthosh02-web
-
-⭐ Thanks for visiting my profile!
+🎯 Building my coding skills every day
