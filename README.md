@@ -22,7 +22,7 @@
 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,html,css,vscode,git,github" />
+  <img src="https://skillicons.dev/icons?i=python,java,html,vscode,git,github" />
 </p>---
 
 📊 GitHub Statistics
