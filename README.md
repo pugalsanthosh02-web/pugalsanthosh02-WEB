@@ -1,6 +1,6 @@
 
 
-# 👨‍💻 Pugalenthi S
+# # 👨‍💻 Pugalenthi S
 
 <p align="center">
   <img src="profile.jpg" width="180" alt="Pugalenthi S"/>
