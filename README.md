@@ -1,34 +1,53 @@
 👋 Hi, I'm Pugalenthi S
 
-💻 Student / Fresher | Python Developer
+🎓 B.Tech Information Technology Student
 
-🚀 About Me
+💻 Aspiring Software Developer
+🐍 Learning Python, Java & HTML
+🌱 Passionate about Software Development
+🎯 Building my coding skills every day
 
-class Developer:
-    def __init__(self):
-        self.name = "Pugalenthi S"
-        self.role = "Student / Fresher"
-        self.skills = ["Python"]
-        self.goal = "Software Developer"
+---
 
-    def introduce(self):
-        print("Hello! Welcome to my GitHub!")
+🛠️ Tech Stack
 
-me = Developer()
-me.introduce()
+- Python
+- Java
+- HTML
+- Git & GitHub
 
-🌱 Currently Learning
+📊 GitHub Statistics
 
-- 🐍 Python Programming
-- 💻 Software Development
-- 🚀 Building projects and improving my coding skills
+"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=pugalsanthosh02-web&show_icons=true&theme=tokyonight)
 
-🎯 My Goal
+"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=pugalsanthosh02-web&layout=compact&theme=tokyonight)
 
-To become a professional Software Developer.
+🟩 Contribution Activity
+
+"Activity Graph" (https://github-readme-activity-graph.vercel.app/graph?username=pugalsanthosh02-web&theme=tokyo-night)
+
+---
+
+🚀 My Projects
+
+- Python Projects
+- Java Projects
+- Web Development Projects
+
+🎯 2026 Goals
+
+- Improve Python programming skills
+- Learn Data Structures and Algorithms
+- Build real-world projects
+- Learn software development tools
+- Contribute to open-source projects
+
+---
 
 🤝 Connect With Me
 
-- GitHub: Pugalenthi S
+""GitHub" (https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)" (https://github.com/pugalsanthosh02-web)
 
-Thanks for visiting my profile! ⭐
+⚡ Code. Learn. Build. Repeat.
+
+⭐ Thanks for visiting my profile!
