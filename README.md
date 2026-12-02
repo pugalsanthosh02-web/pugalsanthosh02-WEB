@@ -5,7 +5,9 @@
 <p align="center">
   <img src="profile.jpg" width="180" alt="Pugalenthi S"/>
 </p><h2 align="center">💙 Python Developer | B.Tech IT Student | Aspiring Software Engineer 💜</h2><p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00CFFF&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Pugalenthi+S;Python+Developer;B.Tech+IT+Student;Aspiring+Software+Engineer;Welcome+to+My+GitHub!" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00CFFF&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Pugalenthi+S;Python+Developer;B.Tech+IT+Student;Aspiring+Software+Engineer;Welcome+to+My+GitHub!" /><p align="center">
+  <img src="profile.png" width="180" alt="Pugalenthi S"/>
+</p>
 </p>---
 
 👨‍💻 About Me
