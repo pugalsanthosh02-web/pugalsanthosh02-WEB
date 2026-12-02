@@ -9,10 +9,37 @@
 
 ---
 
+🚀 About Me
+
+class Developer:
+    def __init__(self):
+        self.name = "Pugalenthi S"
+        self.role = "B.Tech IT Student"
+        self.skills = ["Python", "Java", "HTML"]
+        self.goal = "Software Developer"
+
+    def introduce(self):
+        print("Hello! Welcome to my GitHub!")
+
+me = Developer()
+me.introduce()
+
+🌱 Currently Learning
+
+- 🐍 Python Programming
+- 💻 Software Development
+- 🚀 Building projects and improving my coding skills
+
+🎯 My Goal
+
+To become a professional Software Developer.
+
+---
+
 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,vscode,git,github,java,html" />
+  <img src="https://skillicons.dev/icons?i=python,vscode,git,github,java,html,css" />
 </p>---
 
 📊 GitHub Statistics
@@ -20,8 +47,12 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=pugalsanthosh02-web&show_icons=true&theme=tokyonight" width="48%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pugalsanthosh02-web&layout=compact&theme=tokyonight" width="48%" />
-</p><p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=pugalsanthosh02-web&theme=tokyonight" width="70%" />
+</p>---
+
+🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=pugalsanthosh02-web&theme=tokyonight" />
 </p>---
 
 🐍 Contribution Activity
