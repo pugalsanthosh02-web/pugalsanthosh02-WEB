@@ -1,4 +1,4 @@
-👨‍💻 Pugalenthi S
+
 
 <p align="center">
   <img src="assets/profile.png" width="180" style="border-radius:50%;" alt="Pugalenthi S"/>
