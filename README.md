@@ -1,55 +1,32 @@
-👋 Hi, I'm Pugalenthi S
+👨‍💻 Pugalenthi S
 
-🎓 B.Tech Information Technology Student
+<h2 align="center">⚡ Python Developer | Student | Aspiring Software Engineer ⚡</h2><p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00FF66&center=true&vCenter=true&width=500&lines=Python+Developer;B.Tech+IT+Student;Aspiring+Software+Engineer;Welcome+to+my+GitHub!" />
+</p><p align="center">
+  <img src="assets/profile.png" width="250" />
+</p>---
 
-💻 Aspiring Software Developer
-🐍 Learning Python, Java & HTML
-🌱 Passionate about Software Development
-🎯 Building my coding skills every day
+👨‍💻 About Me
 
----
-
-🚀 About Me
-
-class Developer:
-    def __init__(self):
-        self.name = "Pugalenthi S"
-        self.role = "B.Tech IT Student"
-        self.skills = ["Python", "Java", "HTML"]
-        self.goal = "Software Developer"
-
-    def introduce(self):
-        print("Hello! Welcome to my GitHub!")
-
-me = Developer()
-me.introduce()
-
-🌱 Currently Learning
-
-- 🐍 Python Programming
-- 💻 Software Development
-- 🚀 Building projects and improving my coding skills
-
-🎯 My Goal
-
-To become a professional Software Developer.
-
----
+- 🎓 B.Tech Information Technology Student
+- 💻 Student / Fresher
+- 🐍 Learning Python Programming
+- 🚀 Aspiring Software Developer
+- 🌱 Improving my coding skills every day
 
 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,vscode,git,github,java,html,css" />
+  <img src="https://skillicons.dev/icons?i=python,java,html,css,vscode,git,github" />
 </p>---
 
 📊 GitHub Statistics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=pugalsanthosh02-web&show_icons=true&theme=tokyonight" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pugalsanthosh02-web&layout=compact&theme=tokyonight" width="48%" />
-</p>---
-
-🔥 GitHub Streak
+</p><p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pugalsanthosh02-web&layout=compact&theme=tokyonight" />
+</p>🔥 GitHub Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=pugalsanthosh02-web&theme=tokyonight" />
@@ -63,21 +40,20 @@ To become a professional Software Developer.
 
 🚀 My Projects
 
-I'm working towards building useful projects and improving my development skills.
-
 - 🐍 Python Projects – Coming Soon!
-- 💻 More exciting projects will be added here.
+- 💻 Web Development Projects
+- 🚀 More exciting projects coming soon!
 
 ---
 
 🎯 2026 Goals
 
-- [ ] Improve Python programming skills.
-- [ ] Learn Data Structures and Algorithms.
-- [ ] Build real-world Python projects.
-- [ ] Learn software development tools.
-- [ ] Contribute to open-source projects.
-- [ ] Get my first Software Developer job.
+- [ ] Improve Python programming skills
+- [ ] Learn Data Structures and Algorithms
+- [ ] Build real-world projects
+- [ ] Learn software development tools
+- [ ] Contribute to open-source projects
+- [ ] Get my first Software Developer job
 
 ---
 
@@ -87,6 +63,5 @@ I'm working towards building useful projects and improving my development skills
   <a href="https://github.com/pugalsanthosh02-web">
     <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" />
   </a>
-</p>---
-
-<h3 align="center">⚡ Code. Learn. Build. Repeat. ⚡</h3><h4 align="center">⭐ Thanks for visiting my profile! Have a great day! ⭐</h4>
+</p><h3 align="center">⚡ Code. Learn. Build. Repeat. ⚡</h3>
+<h4 align="center">⭐ Thanks for visiting my profile! ⭐</h4>
