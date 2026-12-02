@@ -1,20 +1,14 @@
 
 
-# # 👨‍💻 Pugalenthi S
+👨‍💻 Pugalenthi S
 
 <p align="center">
   <img src="profile.jpg" width="180" alt="Pugalenthi S"/>
-</p>
-
-<h2 align="center">💙 Python Developer | B.Tech IT Student | Aspiring Software Engineer 💜</h2>
-
-<p align="center">
+</p><h2 align="center">💙 Python Developer | B.Tech IT Student | Aspiring Software Engineer 💜</h2><p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00CFFF&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Pugalenthi+S;Python+Developer;B.Tech+IT+Student;Aspiring+Software+Engineer;Welcome+to+My+GitHub!" />
-</p>
+</p>---
 
----
-
-## 👨‍💻 About Me
+👨‍💻 About Me
 
 - 🎓 B.Tech Information Technology Student
 - 🐍 Python developer with a passion for problem-solving
@@ -25,48 +19,40 @@
 
 ---
 
-## 🛠️ Tech Stack
+🛠️ Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,java,html,css,vscode,git,github" />
-</p>
+</p>---
 
----
-
-## 📊 GitHub Statistics
+📊 GitHub Statistics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=pugalsanthosh02-web&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pugalsanthosh02-web&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-</p>
+</p>---
 
----
-
-## 🔥 GitHub Streak
+🔥 GitHub Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=pugalsanthosh02-web&theme=tokyonight&hide_border=true" />
-</p>
+</p>---
 
----
-
-## 🐍 Contribution Activity
+🐍 Contribution Activity
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=pugalsanthosh02-web&theme=tokyo-night&hide_border=true" width="100%" />
-</p>
+</p>---
+
+🚀 Featured Projects
+
+- 🐍 Python Programming Projects — Python scripts and applications
+- 💻 Web Development Projects — Responsive websites using HTML and CSS
+- 🌟 Upcoming Projects — New applications and open-source contributions
 
 ---
 
-## 🚀 Featured Projects
-
-- 🐍 **Python Programming Projects** — Python scripts and applications
-- 💻 **Web Development Projects** — Responsive websites using HTML and CSS
-- 🌟 **Upcoming Projects** — New applications and open-source contributions
-
----
-
-## 🎯 2026 Goals
+🎯 2026 Goals
 
 - [ ] Master Python programming
 - [ ] Learn data structures and algorithms
@@ -77,13 +63,11 @@
 
 ---
 
-## 🌐 Connect With Me
+🌐 Connect With Me
 
 <p align="center">
   <a href="https://github.com/pugalsanthosh02-web">
     <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
   </a>
-</p>
-
-<h3 align="center">💙 Code. Learn. Build. Repeat. 💜</h3>
+</p><h3 align="center">💙 Code. Learn. Build. Repeat. 💜</h3>
 <h4 align="center">⭐ Thanks for Visiting My Profile! ⭐</h4>
