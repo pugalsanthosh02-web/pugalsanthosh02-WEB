@@ -71,3 +71,5 @@
   </a>
 </p><h3 align="center">💙 Code. Learn. Build. Repeat. 💜</h3>
 <h4 align="center">⭐ Thanks for Visiting My Profile! ⭐</h4>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/pugalenthi-s/)
